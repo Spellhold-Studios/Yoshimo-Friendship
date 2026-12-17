@@ -219,6 +219,14 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 ## <a name="versions" id="versions"></a>Version History
 
 
+##### Version 5.1 &nbsp;(December 17, 2026)
+
+- Fixed an issue where Yoshimo could discuss his encounter with Bodhi before it had concluded.
+- Prevented friendship dialogues from triggering during combat or while enemies are visible.
+- Fixed installation issues and corrected text in the Simplified Chinese translation, thanks to yoshimo0417.
+- Corrected a typo in the English dialogue.
+- Updated GitHub links and badges.
+
 ##### Version 5.0 &nbsp;(March 17, 2024)
 
 - Replaced the previous fix for the original talks with a new one, the same as in EE Fixpack, thus improving compatibility with other mods that also fix the issue (EE Fixpack, Yoshimo Romance)

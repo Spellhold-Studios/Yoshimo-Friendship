@@ -11,7 +11,7 @@ BACKUP ~yoshimo/backup~
 SUPPORT ~http://www.shsforums.net/forum/574-yoshimo-friendship/~
 
 // Version
-VERSION ~v5.0~
+VERSION ~v5.1~
 
 // Readme
 README ~yoshimo/readme/yoshimofriendship-readme-%LANGUAGE%.html~ ~yoshimo/readme/yoshimofriendship-readme-english.html~
