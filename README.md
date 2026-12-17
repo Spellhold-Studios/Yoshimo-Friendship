@@ -1,6 +1,6 @@
 
-![Latest Release](https://img.shields.io/github/v/release/SpellholdStudios/YoshimoFriendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
-![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/SpellholdStudios/YoshimoFriendship?color=gold)
+![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Yoshimo-Friendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
+![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/Spellhold-Studios/Yoshimo-Friendship?color=gold)
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20macOS%20%7C%20linux%20%7C%20Project%20Infinity&color=informational)
 ![Language](https://img.shields.io/static/v1?label=languages&message=English%20%7C%20French%20%7C%20Polish%20%7C%20Chinese%20%7C%20Russian&color=limegreen)
 
@@ -21,11 +21,11 @@ Baldur's Gate Trilogy and EET<h3>
 
 ## 
 
-[![Created Badge](https://badges.pufler.dev/created/SpellholdStudios/YoshimoFriendship?style=plastic)](https://badges.pufler.dev)
-![GitHub repo size](https://img.shields.io/github/repo-size/SpellholdStudios/YoshimoFriendship?style=plastic)
-[![Visits Badge](https://badges.pufler.dev/visits/SpellholdStudios/YoshimoFriendship?color=cyan&style=plastic)](https://badges.pufler.dev) 
+[![Created Badge](https://badges.pufler.dev/created/Spellhold-Studios/Yoshimo-Friendship?style=plastic)](https://badges.pufler.dev)
+![GitHub repo size](https://img.shields.io/github/repo-size/Spellhold-Studios/Yoshimo-Friendship?style=plastic)
+[![Visits Badge](https://badges.pufler.dev/visits/Spellhold-Studios/Yoshimo-Friendship?color=cyan&style=plastic)](https://badges.pufler.dev)
 ![Maintenance](https://img.shields.io/static/v1?label=maintained%3F&message=yes&color=greenlight&style=plastic)
-![GitHub contributors](https://img.shields.io/github/contributors/SpellholdStudios/YoshimoFriendship?color=blueviolet&style=plastic) [![Contributors Display](https://badges.pufler.dev/contributors/SpellholdStudios/YoshimoFriendship?size=30&padding=5&bots=true)](https://badges.pufler.dev)
+![GitHub contributors](https://img.shields.io/github/contributors/Spellhold-Studios/Yoshimo-Friendship?color=blueviolet&style=plastic) [![Contributors Display](https://badges.pufler.dev/contributors/Spellhold-Studios/Yoshimo-Friendship?size=30&padding=5&bots=true)](https://badges.pufler.dev)
 
 ## 
 
@@ -190,7 +190,7 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 - AL|EN: Wrote process which automatically provides Windows, Linux and Mac versions in the same archive file.
 - Polish translation: Lava Del'Vortel, Neysa (proofreading).
 - French translation: Isaya, Ixyon, Graoumf (proofreading) and The d'Oghmatiques.
-- Chinese translation: Merzbau.
+- Chinese translation: Merzbau. Text and installation fixes by yoshimo0417.
 - Russian translation: Arkie.
 - Version 5 fix code: CamDawg.
 
@@ -218,6 +218,14 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 
 ## <a name="versions" id="versions"></a>Version History
 
+
+##### Version 5.1 &nbsp;(December 17, 2026)
+
+- Fixed an issue where Yoshimo could discuss his encounter with Bodhi before it had concluded.
+- Prevented friendship dialogues from triggering during combat or while enemies are visible.
+- Fixed installation issues and corrected text in the Simplified Chinese translation, thanks to yoshimo0417.
+- Corrected a typo in the English dialogue.
+- Updated GitHub links and badges.
 
 ##### Version 5.0 &nbsp;(March 17, 2024)
 

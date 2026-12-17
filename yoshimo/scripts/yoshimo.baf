@@ -92,6 +92,8 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     Global("I#YoshimoFriendTalks","GLOBAL",1)
+    CombatCounter(0)
+    !See([ENEMY])
 THEN
   RESPONSE #100
     MoveToObject(Player1)
@@ -121,6 +123,8 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     Global("I#YoshimoFriendTalks","GLOBAL",9)
+    CombatCounter(0)
+    !See([ENEMY])
 THEN
   RESPONSE #100
     MoveToObject(Player1)
@@ -138,6 +142,7 @@ IF
     RealGlobalTimerExpired("I#YoshimoFriendTalksTimer","GLOBAL")
     Global("I#YoshimoFriendTalks","GLOBAL",12)
     Global("LassalVampires","GLOBAL",3)
+    !Exists("Bodhi2") // Wait for Bodhi to leave after her dialogue.
 THEN
   RESPONSE #100
     IncrementGlobal("I#YoshimoFriendTalks","GLOBAL",1)
@@ -149,6 +154,8 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     Global("I#YoshimoFriendTalks","GLOBAL",13)
+    CombatCounter(0)
+    !See([ENEMY])
 THEN
   RESPONSE #100
     MoveToObject(Player1)
@@ -198,6 +205,8 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     Global("I#YoshimoFriendTalks","GLOBAL",15)
+    CombatCounter(0)
+    !See([ENEMY])
     RealGlobalTimerExpired("I#YoshimoFriendTalksTimer","GLOBAL")
 THEN
   RESPONSE #100
@@ -226,6 +235,8 @@ IF
     !StateCheck(Myself,CD_STATE_NOTVALID)
     !StateCheck(Player1,CD_STATE_NOTVALID)
     Global("I#YoshimoFriendTalks","GLOBAL",17)
+    CombatCounter(0)
+    !See([ENEMY])
 THEN
   RESPONSE #100
     MoveToObject(Player1)
